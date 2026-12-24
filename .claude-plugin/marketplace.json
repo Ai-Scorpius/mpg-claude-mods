@@ -1,0 +1,11 @@
+{
+  "name": "mpg-claude-mods",
+  "owner": { "name": "Ai-Scorpius" },
+  "plugins": [
+    {
+      "name": "orbital-limits",
+      "source": "./orbital-limits",
+      "description": "Shows the 5-hour and weekly usage limits as orbit gauges above the prompt."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "orbital-limits",
+  "version": "0.1.0",
+  "description": "Shows the 5-hour and weekly usage limits as orbit gauges above the prompt.",
+  "types": "./types/index.d.ts"
+}
