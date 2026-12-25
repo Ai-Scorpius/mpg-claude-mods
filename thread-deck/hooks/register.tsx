@@ -45,6 +45,19 @@ Then check for anything unfinished: running work, background tasks, linked sessi
   },
 ] as const
 
+// Green closes, blue saves or reports, amber moves or tidies threads. Dark enough for white text.
+const GREEN = '#1a7f37'
+const BLUE = '#1f6feb'
+const AMBER = '#9a6700'
+const COLOURS: Record<(typeof ACTIONS)[number]['command'], `#${string}`> = {
+  done: GREEN,
+  'save-notes': BLUE,
+  'catch-up': BLUE,
+  'my-turn': BLUE,
+  'fresh-thread': AMBER,
+  'tidy-threads': AMBER,
+}
+
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
     await $.command.register({ name: 'deck', description: 'Show the thread button panel' })
@@ -79,11 +92,15 @@ export const register: Register = on => {
           <Box flexDirection="column">
             <Button
               key={action.command}
-              label={action.label}
+              plain
               onPress={async () => {
                 await $.prompt.submit({ text: action.prompt, asUser: true, consent: `Pressed ${action.label}` })
               }}
-            />
+            >
+              <Box backgroundColor={COLOURS[action.command]} paddingX={1}>
+                <Text color="#ffffff" bold>{action.label}</Text>
+              </Box>
+            </Button>
             <Text dimColor>{action.hint}</Text>
           </Box>
         ))}
