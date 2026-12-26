@@ -4,7 +4,7 @@ Mods for Claude Code.
 
 | Mod | What it does |
 | --- | --- |
-| [orbital-limits](orbital-limits/README.md) | Shows your 5-hour and weekly usage limits as orbit gauges above the prompt |
+| [orbital-limits](orbital-limits/README.md) | Shows your 5-hour and weekly usage limits above the prompt, in four space-age styles |
 | [thread-deck](thread-deck/README.md) | Buttons to wrap up, catch up and tidy threads |
 
 ## Install

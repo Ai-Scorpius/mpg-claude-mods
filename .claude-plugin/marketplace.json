@@ -7,7 +7,7 @@
     {
       "name": "orbital-limits",
       "source": "./orbital-limits",
-      "description": "Shows the 5-hour and weekly usage limits as orbit gauges above the prompt."
+      "description": "Shows the 5-hour and weekly usage limits above the prompt, in four space-age styles."
     },
     {
       "name": "thread-deck",
