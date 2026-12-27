@@ -13,6 +13,11 @@
       "name": "thread-deck",
       "source": "./thread-deck",
       "description": "A button panel for closing, catching up and tidying threads in any project."
+    },
+    {
+      "name": "emoji-mode",
+      "source": "./emoji-mode",
+      "description": "Has Claude use emojis in every reply."
     }
   ]
 }
