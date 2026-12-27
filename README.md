@@ -6,6 +6,7 @@ Mods for Claude Code.
 | --- | --- |
 | [orbital-limits](orbital-limits/README.md) | Shows your 5-hour and weekly usage limits above the prompt, in four space-age styles |
 | [thread-deck](thread-deck/README.md) | Buttons to wrap up, catch up and tidy threads |
+| [emoji-mode](emoji-mode/README.md) | Has Claude use emojis in every reply |
 
 ## Install
 
@@ -23,4 +24,4 @@ From a shell:
 claude plugin install orbital-limits --marketplace Ai-Scorpius/mpg-claude-mods
 ```
 
-For thread-deck, use `thread-deck` in place of `orbital-limits` in the lines above.
+For another mod, use its name in place of `orbital-limits` in the lines above.
