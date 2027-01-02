@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 
-test('the panel draws seven buttons and a press sends that action', async ($, on) => {
+test('the panel draws eight buttons and a press sends that action', async ($, on) => {
   const sent: string[] = []
   on('command.register', (_, e) => ({ value: { command: e.name } }))
   on('ui.open', () => ({ value: { isPlaced: true } }))
@@ -27,12 +27,15 @@ test('the panel draws seven buttons and a press sends that action', async ($, on
     },
   })
 
-  expect((await ui.findAll({ type: 'Button' })).length).toBe(7)
+  expect((await ui.findAll({ type: 'Button' })).length).toBe(8)
   await ui.press({ key: 'catch-up' })
   expect(sent.length).toBe(1)
   expect(sent[0]).toMatch(/Change nothing/)
   await ui.press({ key: 'tidy-notes' })
   expect(sent.length).toBe(2)
   expect(sent[1]).toMatch(/CLAUDE\.md/)
+  await ui.press({ key: 'summary' })
+  expect(sent.length).toBe(3)
+  expect(sent[2]).toMatch(/summary of this project/)
   await ui.unmount()
 })
